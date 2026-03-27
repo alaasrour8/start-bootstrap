@@ -1,22 +1,17 @@
-/* ====== ROOT VARIABLES ====== */
-:root {
-    --primary: #f4623a;
-    --dark: #343a40;
-    --gray: #6c757d;
-}
-
-/* ====== RESET ====== */
 * {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
 }
-
+:root {
+    --primary: #f4623a;
+    --dark: #343a40;
+    --gray: #6c757d;
+}
 body {
     font-family: 'Roboto', sans-serif;
 }
 
-/* ====== GLOBAL ====== */
 .flex {
     display: flex;
 }
@@ -34,7 +29,6 @@ body {
     font-weight: 600;
 }
 
-/* ====== NAVBAR ====== */
 .nav-header {
     padding: 48px 0;
     position: absolute;
@@ -72,7 +66,6 @@ body {
     color: var(--primary);
 }
 
-/* ====== HERO ====== */
 .hero {
     height: 100vh;
     display: flex;
@@ -105,7 +98,6 @@ body {
     color: white;
 }
 
-/* ====== CONTENT ====== */
 .content-block {
     padding: 100px 0;
     text-align: center;
@@ -122,7 +114,6 @@ body {
     font-size: 16px;
 }
 
-/* ====== ABOUT ====== */
 .highlight-section {
     background: var(--primary);
     color: white;
@@ -133,7 +124,6 @@ body {
     color: var(--dark);
 }
 
-/* ====== SERVICES ====== */
 .row {
     display: flex;
     flex-wrap: wrap;
@@ -162,7 +152,6 @@ body {
     color: var(--gray);
 }
 
-/* ====== PORTFOLIO ====== */
 .gallery {
     width: 100%;
 }
@@ -196,7 +185,6 @@ body {
     opacity: 1;
 }
 
-/* ====== DOWNLOAD ====== */
 .download-area {
     padding: 80px 0;
     background: var(--dark);
@@ -217,7 +205,6 @@ body {
     font-weight: 600;
 }
 
-/* ====== CONTACT ====== */
 .message-form {
     max-width: 600px;
     margin: auto;
@@ -257,13 +244,6 @@ body {
     font-size: 12px;
     color: var(--primary);
 }
-
-.text-area {
-    height: 150px;
-    resize: none;
-}
-
-/* ====== BUTTON SEND ====== */
 .btn-send {
     width: 100%;
     padding: 15px;
@@ -272,13 +252,11 @@ body {
     border-radius: 30px;
 }
 
-/* ====== PHONE ====== */
 .phone-info {
     margin-top: 30px;
     color: var(--gray);
 }
 
-/* ====== FOOTER ====== */
 .site-footer {
     padding: 25px;
     background: #e3e7e7;
@@ -286,7 +264,6 @@ body {
     color: #949393;
 }
 
-/* ====== RESPONSIVE ====== */
 @media (max-width: 768px) {
     .gallery-row {
         grid-template-columns: repeat(2, 1fr);

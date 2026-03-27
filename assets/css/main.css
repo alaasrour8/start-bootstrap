@@ -1,27 +1,20 @@
-/* ===== RESET ===== */
 * {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
 }
-
-/* ===== ROOT VARIABLES ===== */
 :root {
     --spacer: 5px;
-
     --primary: #f4623a;
     --primary-dark: #d94e2f;
-
     --secondary: #6c757d;
     --success: #28a745;
     --info: #17a2b8;
     --warning: #ffc107;
     --danger: #dc3545;
-
     --light: #f8f9fa;
     --dark: #212529;
     --white: #ffffff;
-
     --gray: #6c757d;
     --gray-light: #adb5bd;
     --gray-dark: #343a40;
@@ -29,7 +22,6 @@
     --border-color: #dee2e6;
 }
 
-/* ===== GLOBAL ===== */
 html {
     scroll-behavior: smooth;
 }
@@ -42,7 +34,7 @@ body {
     background: var(--white);
 }
 
-/* ===== CONTAINER ===== */
+
 .container,
 .wrapper,
 .section {
@@ -62,23 +54,21 @@ body {
     align-items: center;
 }
 
-/* ⚠️ تصحيح الاسم (كان فيه غلط إملائي) */
 .container-sm {
     width: 70%;
     margin: auto;
 }
 
-/* ===== TYPOGRAPHY ===== */
 h1, h2, h3, h4, h5, h6 {
     font-weight: 700;
 }
 
-/* ⚠️ كان عامل مشكلة */
+
 p {
     line-height: 1.6;
 }
 
-/* ===== LINKS ===== */
+
 a {
     text-decoration: none;
     color: var(--primary);
@@ -92,13 +82,13 @@ ul {
     list-style: none;
 }
 
-/* ===== IMAGES ===== */
+
 img {
     width: 100%;
     display: block;
 }
 
-/* ===== FLEX ===== */
+
 .flex,
 .d-flex {
     display: flex;
@@ -109,7 +99,7 @@ img {
     flex-wrap: wrap;
 }
 
-/* ===== ALIGN ===== */
+
 .align-center {
     align-items: center;
 }
@@ -122,7 +112,7 @@ img {
     justify-content: space-between;
 }
 
-/* ===== GRID ===== */
+
 .grid-2 {
     display: grid;
     grid-template-columns: repeat(2, 1fr);
@@ -138,7 +128,6 @@ img {
     grid-template-columns: repeat(4, 1fr);
 }
 
-/* ===== BUTTONS ===== */
 .btn {
     padding: 12px 30px;
     border: none;
@@ -164,7 +153,7 @@ img {
     color: var(--dark);
 }
 
-/* ===== INPUT ===== */
+
 input,
 textarea {
     font-family: inherit;
@@ -175,7 +164,24 @@ textarea:focus {
     outline: none;
 }
 
-/* ===== UTILITIES ===== */
+.flex { display: flex; }
+.align-center { align-items: center; }
+.justify-center { justify-content: center; }
+
+.text-center { text-align: center; }
+
+.btn {
+    padding: 12px 30px;
+    border-radius: 30px;
+    border: none;
+    cursor: pointer;
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: auto;
+}
 .text-center {
     text-align: center;
 }
@@ -188,13 +194,7 @@ textarea:focus {
     border-radius: 5px;
 }
 
-/* ===== ANIMATIONS ===== */
-@keyframes fadeIn {
-    from { opacity: 0; }
-    to { opacity: 1; }
-}
 
-/* ===== RESPONSIVE ===== */
 @media (max-width: 992px) {
     .grid-4 {
         grid-template-columns: repeat(2, 1fr);
